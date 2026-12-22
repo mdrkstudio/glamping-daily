@@ -1,0 +1,13 @@
+[
+  {"type":"lead","source":"vk1","id":"42","at":"2026-12-17T10:00:00+03:00"},
+  {"type":"lead","source":"vk1","id":"42","at":"2026-12-17T10:00:00+03:00"},
+  {"type":"lead","source":"vk2","id":"42","at":"2026-12-17T10:05:00+03:00"},
+  {"type":"lead","source":"site","id":"F1","visit":"V1","at":"2026-12-17T10:10:00+03:00"},
+  {"type":"visit","id":"V1","at":"2026-12-17T10:08:00+03:00"},
+  {"type":"booking","id":"B1","source":"vk1","lead":"42","nights":2,"at":"2026-12-17T11:00:00+03:00"},
+  {"type":"payment","id":"P1","booking":"B1","at":"2026-12-17T11:15:00+03:00"},
+  {"type":"payment","id":"P1","booking":"B1","at":"2026-12-17T11:15:00+03:00"},
+  {"type":"payment","id":"P2","booking":"B1","at":"2026-12-17T12:00:00+03:00"},
+  {"type":"booking","id":"B2","source":"vk2","lead":"42","nights":1,"at":"2026-12-17T12:30:00+03:00"},
+  {"type":"cancel","booking":"B2","at":"2026-12-17T13:00:00+03:00"}
+]
